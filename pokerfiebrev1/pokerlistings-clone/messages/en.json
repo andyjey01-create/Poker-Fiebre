@@ -1,0 +1,141 @@
+{
+  "navigation": {
+    "news": "News",
+    "onlinePoker": "Online Poker",
+    "rules": "Rules",
+    "strategies": "Strategies",
+    "tools": "Tools",
+    "onlineCasinos": "Online Casinos",
+    "search": "Search..."
+  },
+  "news": {
+    "latest": "Latest Poker News",
+    "wsop": "WSOP News",
+    "promotions": "Poker Promotions",
+    "blog": "Blog",
+    "podcasts": "Podcasts",
+    "tournaments": "Tournaments",
+    "videos": "Videos",
+    "liveStreaming": "Live Streaming"
+  },
+  "onlinePoker": {
+    "bestSites": "Best Poker Sites",
+    "bonuses": "Popular Bonuses",
+    "realMoney": "Real Money Poker",
+    "sweepstakes": "Sweepstakes Poker",
+    "apps": "Poker Apps",
+    "freeApps": "Free Apps",
+    "variations": "Game Variations",
+    "withFriends": "Play with Friends"
+  },
+  "rules": {
+    "beginners": "Rules for Beginners",
+    "howToPlay": "How to Play Poker",
+    "handRankings": "Hand Rankings",
+    "positions": "Poker Positions",
+    "texasHoldem": "Texas Hold'em Rules",
+    "omaha": "Omaha Rules",
+    "chinese": "Chinese Poker Rules",
+    "sevenStud": "7 Card Stud Rules"
+  },
+  "strategies": {
+    "best": "Best Strategies",
+    "potOdds": "How to Calculate Pot Odds",
+    "startingHands": "Starting Hands Cheat Sheet",
+    "cashGame": "Cash Game",
+    "tournament": "Tournament",
+    "sitAndGo": "Sit & Go",
+    "proTips": "Pro Tips"
+  },
+  "tools": {
+    "proTools": "Pro Tools",
+    "oddsCalculator": "Odds Calculator",
+    "handWins": "Which Hand Wins Calculator",
+    "sidePot": "Side Pot Calculator",
+    "quizzes": "Quizzes"
+  },
+  "casinos": {
+    "sites": "Online Casino Sites",
+    "bonuses": "Best Casino Bonuses",
+    "sweepstakes": "Sweepstakes Casinos",
+    "social": "Social Casinos",
+    "live": "Live Casinos",
+    "games": "Popular Games"
+  },
+  "hero": {
+    "title": "This is PokerListings",
+    "description": "Well over one million online poker players have taken advantage of PokerListings exclusive sign-up deals and we've paid out several million dollars in freerolls over the past years. Join a community of like-minded people!",
+    "since": "Since:",
+    "nominations": "Nominations:"
+  },
+  "casino": {
+    "review": "Review",
+    "visitSite": "Visit Site",
+    "terms": "T&Cs Apply | Play Responsibly | GambleAware"
+  },
+  "fortuneWheel": {
+    "title": "Fortune Wheel",
+    "subtitle": "Spin to Win"
+  },
+  "sections": {
+    "latestNews": "Latest Poker News",
+    "strategies": "Poker Strategy Guides"
+  },
+  "news": {
+    "wsopUpdates": "WSOP 2024 Updates",
+    "wsopDescription": "Latest updates from the World Series of Poker including tournament schedules and results.",
+    "bonuses": "Online Poker Bonuses",
+    "bonusesDescription": "Discover the best welcome bonuses and promotions from top poker sites.",
+    "readMore": "Read More"
+  },
+  "strategies": {
+    "texasBasics": "Texas Hold'em Basics",
+    "texasDescription": "Master the fundamentals of the world's most popular poker variant.",
+    "potCalculator": "Pot Odds Calculator",
+    "potDescription": "Use our free tools to improve your poker decision making.",
+    "learnMore": "Learn More",
+    "tryNow": "Try Now"
+  },
+  "footer": {
+    "about": "About PokerListings",
+    "aboutDescription": "The leading source for poker news, guides, strategies, and reviews since 2003.",
+    "quickLinks": "Quick Links",
+    "bestSites": "Best Poker Sites",
+    "bonuses": "Poker Bonuses",
+    "rules": "Poker Rules",
+    "strategyGuides": "Strategy Guides",
+    "tools": "Tools",
+    "oddsCalculator": "Odds Calculator",
+    "handRankings": "Hand Rankings",
+    "quiz": "Poker Quiz",
+    "startingHands": "Starting Hands",
+    "support": "Support",
+    "contact": "Contact Us",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "responsible": "Responsible Gaming",
+    "copyright": "© 2024 PokerListings. All rights reserved."
+  },
+  "casinos": {
+    "stakeUS": {
+      "name": "Stake.US Casino",
+      "offer": "$55 Stake Cash + 260K Gold Coins"
+    },
+    "crownCoins": {
+      "name": "Crown Coins Casino",
+      "offer": "100,000 CC & 2 FREE SC"
+    },
+    "appeak": {
+      "name": "Appeak Poker",
+      "offer": "FREE 5,000 Chips"
+    },
+    "fortuneWheelz": {
+      "name": "Fortune Wheelz Casino",
+      "offer": "100% on 1st Purchase +250 Free Spins"
+    },
+    "realPrize": {
+      "name": "Real Prize Casino",
+      "offer": "Up to a 100% Matchup Welcome Bonus"
+    }
+  }
+}

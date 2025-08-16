@@ -1,0 +1,141 @@
+{
+  "navigation": {
+    "news": "Noticias",
+    "onlinePoker": "Póker Online",
+    "rules": "Reglas",
+    "strategies": "Estrategias",
+    "tools": "Herramientas",
+    "onlineCasinos": "Casinos Online",
+    "search": "Buscar..."
+  },
+  "news": {
+    "latest": "Últimas Noticias de Póker",
+    "wsop": "Noticias WSOP",
+    "promotions": "Promociones de Póker",
+    "blog": "Blog",
+    "podcasts": "Podcasts",
+    "tournaments": "Torneos",
+    "videos": "Videos",
+    "liveStreaming": "Transmisiones en Vivo"
+  },
+  "onlinePoker": {
+    "bestSites": "Mejores Sitios de Póker",
+    "bonuses": "Bonos Populares",
+    "realMoney": "Póker con Dinero Real",
+    "sweepstakes": "Póker de Sorteos",
+    "apps": "Apps de Póker",
+    "freeApps": "Apps Gratuitas",
+    "variations": "Variaciones del Juego",
+    "withFriends": "Jugar con Amigos"
+  },
+  "rules": {
+    "beginners": "Reglas para Principiantes",
+    "howToPlay": "Cómo Jugar al Póker",
+    "handRankings": "Clasificación de Manos",
+    "positions": "Posiciones en el Póker",
+    "texasHoldem": "Reglas del Texas Hold'em",
+    "omaha": "Reglas del Omaha",
+    "chinese": "Reglas del Póker Chino",
+    "sevenStud": "Reglas del 7 Card Stud"
+  },
+  "strategies": {
+    "best": "Mejores Estrategias",
+    "potOdds": "Cómo Calcular Pot Odds",
+    "startingHands": "Hoja de Trucos de Manos Iniciales",
+    "cashGame": "Juego de Dinero",
+    "tournament": "Torneos",
+    "sitAndGo": "Sit & Go",
+    "proTips": "Consejos de Profesionales"
+  },
+  "tools": {
+    "proTools": "Herramientas Profesionales",
+    "oddsCalculator": "Calculadora de Probabilidades",
+    "handWins": "Calculadora de Manos Ganadoras",
+    "sidePot": "Calculadora de Bote Lateral",
+    "quizzes": "Cuestionarios"
+  },
+  "casinos": {
+    "sites": "Sitios de Casino Online",
+    "bonuses": "Mejores Bonos de Casino",
+    "sweepstakes": "Casinos de Sorteos",
+    "social": "Casinos Sociales",
+    "live": "Casinos en Vivo",
+    "games": "Juegos Populares"
+  },
+  "hero": {
+    "title": "Esto es PokerListings",
+    "description": "Más de un millón de jugadores de póker online se han beneficiado de las ofertas exclusivas de registro de PokerListings y hemos pagado varios millones de dólares en freerolls durante los últimos años. ¡Únete a una comunidad de personas con ideas afines!",
+    "since": "Desde:",
+    "nominations": "Nominaciones:"
+  },
+  "casino": {
+    "review": "Reseña",
+    "visitSite": "Visitar Sitio",
+    "terms": "Se aplican T&C | Juega Responsablemente | GambleAware"
+  },
+  "fortuneWheel": {
+    "title": "Rueda de la Fortuna",
+    "subtitle": "Gira para Ganar"
+  },
+  "sections": {
+    "latestNews": "Últimas Noticias de Póker",
+    "strategies": "Guías de Estrategia de Póker"
+  },
+  "news": {
+    "wsopUpdates": "Actualizaciones WSOP 2024",
+    "wsopDescription": "Últimas actualizaciones de las Series Mundiales de Póker incluyendo horarios de torneos y resultados.",
+    "bonuses": "Bonos de Póker Online",
+    "bonusesDescription": "Descubre los mejores bonos de bienvenida y promociones de los mejores sitios de póker.",
+    "readMore": "Leer Más"
+  },
+  "strategies": {
+    "texasBasics": "Fundamentos del Texas Hold'em",
+    "texasDescription": "Domina los fundamentos de la variante de póker más popular del mundo.",
+    "potCalculator": "Calculadora de Pot Odds",
+    "potDescription": "Usa nuestras herramientas gratuitas para mejorar tu toma de decisiones en el póker.",
+    "learnMore": "Aprender Más",
+    "tryNow": "Probar Ahora"
+  },
+  "footer": {
+    "about": "Acerca de PokerListings",
+    "aboutDescription": "La fuente líder de noticias, guías, estrategias y reseñas de póker desde 2003.",
+    "quickLinks": "Enlaces Rápidos",
+    "bestSites": "Mejores Sitios de Póker",
+    "bonuses": "Bonos de Póker",
+    "rules": "Reglas de Póker",
+    "strategyGuides": "Guías de Estrategia",
+    "tools": "Herramientas",
+    "oddsCalculator": "Calculadora de Probabilidades",
+    "handRankings": "Clasificación de Manos",
+    "quiz": "Quiz de Póker",
+    "startingHands": "Manos Iniciales",
+    "support": "Soporte",
+    "contact": "Contáctanos",
+    "terms": "Términos y Condiciones",
+    "privacy": "Política de Privacidad",
+    "responsible": "Juego Responsable",
+    "copyright": "© 2024 PokerListings. Todos los derechos reservados."
+  },
+  "casinos": {
+    "stakeUS": {
+      "name": "Stake.US Casino",
+      "offer": "$55 en Stake Cash + 260K Monedas de Oro"
+    },
+    "crownCoins": {
+      "name": "Crown Coins Casino",
+      "offer": "100,000 CC y 2 SC GRATIS"
+    },
+    "appeak": {
+      "name": "Appeak Poker",
+      "offer": "5,000 Fichas GRATIS"
+    },
+    "fortuneWheelz": {
+      "name": "Fortune Wheelz Casino",
+      "offer": "100% en la 1ra Compra +250 Giros Gratis"
+    },
+    "realPrize": {
+      "name": "Real Prize Casino",
+      "offer": "Hasta 100% de Bono de Bienvenida"
+    }
+  }
+}
